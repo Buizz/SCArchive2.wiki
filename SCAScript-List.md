@@ -74,38 +74,37 @@ function sca_CreateButton(
 )
 ```
 <code>label</code>   
-로그 출력 용 함수 번호입니다.
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
 
 <code>x</code>   
-반환 받을 때 사용하는 index값입니다
+생성될 X위치입니다.
 
 <code>y</code>   
-값을 넘길 테이블입니다.
+생성될 Y위치입니다.
 
 <code>width</code>   
-반환 받을 때 사용하는 index값입니다
+가로 크기입니다.
 
 <code>height</code>   
-값을 넘길 테이블입니다.
+세로 크기입니다.
 
 <code>layer</code>   
-반환 받을 때 사용하는 index값입니다
+Tile,UI의 값만 가능합니다.
 
 <code>border</code>   
-값을 넘길 테이블입니다.
+LeftTop, RightTop, LeftBottom, RightBottom, Center, Mouse, Map값만 가능합니다.
 
 <code>borderbrush</code>   
-반환 받을 때 사용하는 index값입니다
+외곽선 브러시입니다. 미리 추가된 브러시 Key를 입력해야 합니다.
 
 <code>defaultbrush</code>   
-값을 넘길 테이블입니다.
+기본 브러시입니다. 미리 추가된 브러시 Key를 입력해야 합니다.
 
 <code>hoverbrush</code>   
-반환 받을 때 사용하는 index값입니다
+마우스가 올라 갔을 때 브러시입니다. 미리 추가된 브러시 Key를 입력해야 합니다.
 
 <code>clickbrush</code>   
-값을 넘길 테이블입니다.
-
+클릭 되었을 때 브러시입니다. 미리 추가된 브러시 Key를 입력해야 합니다.
 
 
 
