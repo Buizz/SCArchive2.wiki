@@ -1,41 +1,120 @@
+# 기본
+## sca_logprint
+SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+```lua
+function sca_logprint(
+    string logtext
+)
+```
+<code>logtext</code>   
+입력할 텍스트입니다.
 
+## sys_returnval
+값을 맵으로 반환하는 함수입니다. 맵에서 Lua 함수를 호출 시 자동으로 사용됩니다.
+수동으로 호출하여 값을 여러 개 넘기는 식의 이용이 가능합니다.
+반환 테이블의 인덱스가 10개를 넘길 수 없으며 배열은 사용 가능하나 이중 배열은 사용 불가능합니다.
+```lua
+function sys_returnval(
+    int funcnum,
+    int returnindex,
+    luatable table
+)
+```
+<code>funcnum</code>   
+로그 출력 용 함수 번호입니다.
 
-기본
-sca_logprint(logtext)
-Logtext : 로그
-sca프로그램에 적힐 로그
+<code>returnindex</code>   
+반환 받을 때 사용하는 index값입니다
 
-sys_returnval	funcnum	returnindex	table
-	로그 출력용 함수 번호	반환될 때 찾아 가기 	넘길 값입니다.
-	참고용이므로 아무값 가능	위한 인덱스 입니다.
-값을 반환하는 함수. 맵에서 호출시 자동으로 사용되며 함수 내부에 사용도 가능.
-	• 반환 조건
-	배열, 문자열, 숫자를 반환할 수 있으며 반환 값은 10개를 넘길 수 없습니다.
-	배열안에 배열이 들어가는 이중 배열 구조는 반환 할 수 없습니다.
+<code>table</code>   
+값을 넘길 테이블입니다.
 
+## sca_onStartScript
+SCA가 첫 연결 시 무조건 호출되는 함수입니다.
+초기화를 하실 때 사용하면 됩니다.
+```lua
+function sca_onStartScript(
 
-sca_onStartScript	
-	
-Sca가 첫 연결될때 자동 호출되는 함수
+)
+```
 
-
-오버레이
-sca_overlayStart	
-	
+# 오버레이
+## sca_overlayStart
 오버레이를 시작하기 위해 실행해야 합니다.
+```lua
+function sca_overlayStart(
 
-sca_overlayStop	
-	
+)
+```
+
+## sca_overlayStop
 오버레이를 종료합니다.
+```lua
+function sca_overlayStop(
 
-Button
+)
+```
 
-sca_CreateButton		
+# Button
+## sca_CreateButton
+설명
+```lua
+function sca_CreateButton(
+    string label,
+    float x,
+    float y,
+    float width,
+    float height,
+    string layer,
+    string border,
+    string borderbrush,
+    string defaultbrush,
+    string hoverbrush,
+    string clickbrush
+)
+```
+<code>label</code>   
+로그 출력 용 함수 번호입니다.
 
+<code>x</code>   
+반환 받을 때 사용하는 index값입니다
+
+<code>y</code>   
+값을 넘길 테이블입니다.
+
+<code>width</code>   
+반환 받을 때 사용하는 index값입니다
+
+<code>height</code>   
+값을 넘길 테이블입니다.
+
+<code>layer</code>   
+반환 받을 때 사용하는 index값입니다
+
+<code>border</code>   
+값을 넘길 테이블입니다.
+
+<code>borderbrush</code>   
+반환 받을 때 사용하는 index값입니다
+
+<code>defaultbrush</code>   
+값을 넘길 테이블입니다.
+
+<code>hoverbrush</code>   
+반환 받을 때 사용하는 index값입니다
+
+<code>clickbrush</code>   
+값을 넘길 테이블입니다.
+
+
+
+
+		
+
+sca_CreateButtonWithImage	
 
 sca_AddButton		
-
-sca_CreateButtonWithImage		
+	
 
 sca_GetButton		
 
