@@ -1,20 +1,20 @@
 # 기본
-## sca_logprint
+## sca_log_print
 SCA런처의 로그 창에 특정 텍스트를 출력합니다.
 ```lua
-function sca_logprint(
+function sca_log_print(
     string logtext
 )
 ```
 <code>logtext</code>   
 입력할 텍스트입니다.
 
-## sys_returnval
+## sys_return_val
 값을 맵으로 반환하는 함수입니다. 맵에서 Lua 함수를 호출 시 자동으로 사용됩니다.
 수동으로 호출하여 값을 여러 개 넘기는 식의 이용이 가능합니다.
 반환 테이블의 인덱스가 10개를 넘길 수 없으며 배열은 사용 가능하나 이중 배열은 사용 불가능합니다.
 ```lua
-function sys_returnval(
+function sys_return_val(
     int funcnum,
     int returnindex,
     luatable table
@@ -29,20 +29,20 @@ function sys_returnval(
 <code>table</code>   
 값을 넘길 테이블입니다.
 
-## sca_onStartScript
+## sca_on_start_script
 SCA가 첫 연결 시 무조건 호출되는 함수입니다.
 초기화를 하실 때 사용하면 됩니다.
 ```lua
-function sca_onStartScript(
+function sca_on_start_script(
 
 )
 ```
 
 # 오버레이
-## sca_overlayStart
+## sca_overlay_start
 오버레이를 시작하기 위해 실행해야 합니다.
 ```lua
-function sca_overlayStart(
+function sca_overlay_start(
 
 )
 ```
