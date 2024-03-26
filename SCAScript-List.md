@@ -54,6 +54,7 @@ function sca_overlay_stop(
 
 )
 ```
+sca_add_brush
 
 # Button
 ## sca_create_button
