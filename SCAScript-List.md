@@ -17,7 +17,7 @@ function sca_log_print(
 function sys_return_val(
     int funcnum,
     int returnindex,
-    luatable table
+    table table
 )
 ```
 <code>funcnum</code>   
@@ -62,119 +62,53 @@ sca_add_brush
 ```lua
 function sca_create_button(
     string label,
-    float x,
-    float y,
-    float width,
-    float height,
-    string layer,
-    string border,
-    string borderbrush,
-    string defaultbrush,
-    string hoverbrush,
-    string clickbrush
+    table options
+    {
+        float x=10
+        float y=10
+        float width=100
+        float height=20
+        string layer="UI"
+        string border="LeftTop"
+        string borderbrush="buttonborder"
+        string defaultbrush="buttonbackground"
+        string hoverbrush="buttonhover"
+        string clickbrush="buttonclick"
+        string disablebrush="buttondisable"
+        string textbrush="textcolor"
+        string defaultimage="blank"
+        string hoverimage="blank"
+        string clickimage="blank"
+        string disableimage="blank"
+        bool isusebrush=true
+        bool isenable=true
+        string text=""
+    }
 )
 ```
 <code>label</code>   
 컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
 
-<code>x</code>   
-생성될 X위치입니다.
-
-<code>y</code>   
-생성될 Y위치입니다.
-
-<code>width</code>   
-가로 크기입니다.
-
-<code>height</code>   
-세로 크기입니다.
-
-<code>layer</code>   
-Tile,UI의 값만 가능합니다.
-
-<code>border</code>   
-LeftTop, RightTop, LeftBottom, RightBottom, Center, Mouse, Map값만 가능합니다.
-
-<code>borderbrush</code>   
-외곽선 브러시입니다. 미리 추가된 브러시 Key를 입력해야 합니다.
-
-<code>defaultbrush</code>   
-기본 브러시입니다. 미리 추가된 브러시 Key를 입력해야 합니다.
-
-<code>hoverbrush</code>   
-마우스가 올라 갔을 때 브러시입니다. 미리 추가된 브러시 Key를 입력해야 합니다.
-
-<code>clickbrush</code>   
-클릭 되었을 때 브러시입니다. 미리 추가된 브러시 Key를 입력해야 합니다.
-
-
-
-		
-
-sca_create_button_with_image	
-
-sca_add_button		
-	
-
-sca_get_button		
-
-sca_remove_button		
-
-Event
-sca_on_button_click	key
-	클릭된 버튼의 이름
-버튼 클릭시 호출되는 함수. 선언하면 자동으로 호출됩니다.
-
-
-Image
-sca_add_image		
-
-sca_create_image		
-
-sca_get_image		
-
-sca_remove_image		
-
-
-Text
-sca_add_text		
-
-sca_create_text		
-
-sca_get_text		
-
-sca_remove_text		
-
-
-Window
-sca_add_window		
-
-sca_create_window		
-
-sca_get_window		
-
-sca_remove_window		
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-d
+<code>options</code>   
+컨트롤의 속성입니다.
+| 키 | 값 |
+|---|---|
+| text | 버튼에 적혀있는 텍스트입니다. |
+| textbrush | 텍스트의 브러시입니다. |
+| x | 생성될 x위치입니다. |
+| y | 생성될 Y위치입니다. |
+| width | 가로 크기입니다. |
+| height | 세로 크기입니다. |
+| layer | [Tile,UI] |
+| border | [LeftTop, RightTop, LeftBottom, RightBottom, Center, Mouse, Map] |
+| borderbrush | 외곽선 브러시입니다. |
+| defaultbrush | 기본 브러시입니다. |
+| hoverbrush | 마우스가 있을 때의 브러시입니다. |
+| clickbrush | 클릭 했을 때의 브러시입니다. |
+| disablebrush | 비활성화 되었을 때의 브러시입니다. |
+| defaultimage | 기본 이미지입니다. |
+| hoverimage | 마우스가 있을 때의 이미지입니다. |
+| clickimage | 클릭 했을 때의 이미지입니다. |
+| disableimage | 비활성화 되었을 때의 이미지입니다. |
+| isusebrush | 이미지를 사용해 그릴지 브러시를 사용해 그릴지 설정합니다. |
+| isenable | 버튼을 활성화 할지 선택합니다. |
