@@ -112,5 +112,48 @@ function sca_create_button(
 | clickimage | 클릭 했을 때의 이미지입니다. |
 | disableimage | 비활성화 되었을 때의 이미지입니다. |
 | isusebrush | 이미지를 사용해 그릴지 브러시를 사용해 그릴지 설정합니다. |
-| isvisibility | 버튼이 보일지 결정합니다. |
-| isenable | 버튼을 활성화 할지 선택합니다. |
+| isvisibility | 컨트롤이 보일지 결정합니다. |
+| isenable | 컨트롤을 활성화 할지 선택합니다. |
+
+# Window
+## sca_create_window
+설명
+```lua
+function sca_create_window(
+    string label,
+    table options
+    {
+        float x=10
+        float y=10
+        float width=100
+        float height=100
+        string layer="UI"
+        string border="LeftTop"
+        string borderbrush="windowborder"
+        string fillbrush="buttonbackground"
+        bool isfix=false
+        bool isvisibility=true
+        bool isenable=true
+    }
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
+<code>options</code>   
+컨트롤의 속성입니다.
+| 키 | 값 |
+|---|---|
+| text | 버튼에 적혀있는 텍스트입니다. |
+| textbrush | 텍스트의 브러시입니다. |
+| x | 생성될 x위치입니다. |
+| y | 생성될 Y위치입니다. |
+| width | 가로 크기입니다. |
+| height | 세로 크기입니다. |
+| layer | [Tile,UI] |
+| border | [LeftTop, RightTop, LeftBottom, RightBottom, Center, Mouse, Map] |
+| borderbrush | 외곽선 브러시입니다. |
+| fillbrush | 배경 브러시입니다. |
+| isfix | 드래그로 이동 할 수 있을지 결정합니다. |
+| isvisibility | 컨트롤이 보일지 결정합니다. |
+| isenable | 컨트롤을 활성화 할지 선택합니다. |
