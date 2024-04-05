@@ -146,13 +146,11 @@ function sca_remove_button(
 컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
 
 # Window
-
-<code>textlabels</code>   
-textlabel이 들어 있는 Luatable입니다.
-<code>images</code>   
-image이 들어 있는 Luatable입니다.
-<code>buttons</code>   
-button이 들어 있는 Luatable입니다.
+| 키 | 값 |
+|---|---|
+| textlabels | textlabel이 들어 있는 table입니다. |
+| images | image가 들어 있는 table입니다. |
+| buttons | button가 들어 있는 table입니다. |
 
 ## sca_create_window
 창을 생성하여 반환합니다. 여려가지 컨트롤러들을 담을 수 있고,
