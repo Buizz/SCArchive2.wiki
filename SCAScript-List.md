@@ -122,8 +122,8 @@ function sca_add_button(
     button inGameButton
 )
 ```
-<code>label</code>   
-컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+<code>inGameButton</code>   
+넣을 버튼입니다. sca_create_button로 생성된 버튼을 넣으면 됩니다.
 
 ## sca_get_button
 화면에서 버튼을 찾아서 반환합니다.
