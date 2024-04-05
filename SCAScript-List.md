@@ -81,6 +81,7 @@ function sca_create_button(
         string clickimage="blank"
         string disableimage="blank"
         bool isusebrush=true
+        bool isvisibility=true
         bool isenable=true
         string text=""
     }
@@ -111,4 +112,5 @@ function sca_create_button(
 | clickimage | 클릭 했을 때의 이미지입니다. |
 | disableimage | 비활성화 되었을 때의 이미지입니다. |
 | isusebrush | 이미지를 사용해 그릴지 브러시를 사용해 그릴지 설정합니다. |
+| isvisibility | 버튼이 보일지 결정합니다. |
 | isenable | 버튼을 활성화 할지 선택합니다. |
