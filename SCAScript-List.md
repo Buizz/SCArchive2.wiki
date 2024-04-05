@@ -175,8 +175,6 @@ function sca_create_window(
 컨트롤의 속성입니다.
 | 키 | 값 |
 |---|---|
-| text | 버튼에 적혀있는 텍스트입니다. |
-| textbrush | 텍스트의 브러시입니다. |
 | x | 생성될 x위치입니다. |
 | y | 생성될 Y위치입니다. |
 | width | 가로 크기입니다. |
@@ -197,12 +195,12 @@ function sca_add_window(
 )
 ```
 <code>inGameWindow</code>   
-넣을 입니다. sca_create_window로 생성된 버튼을 넣으면 됩니다.
+넣을 입니다. sca_create_window로 생성된 창을 넣으면 됩니다.
 
-## sca_add_window
+## sca_get_window
 화면에서 창을 찾아서 반환합니다.
 ```lua
-function sca_add_window(
+function sca_get_window(
     string label
 )
 ```
@@ -218,3 +216,138 @@ function sca_remove_window(
 ```
 <code>label</code>   
 컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
+# Image
+## sca_create_image
+이미지를 생성합니다.
+```lua
+function sca_create_image(
+    string label,
+    table options
+    {
+        float x=10
+        float y=10
+        string layer="UI"
+        string border="LeftTop"
+        string image="blank"
+        bool isvisibility=true
+        bool isenable=true
+    }
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
+<code>options</code>   
+컨트롤의 속성입니다.
+| 키 | 값 |
+|---|---|
+| x | 생성될 x위치입니다. |
+| y | 생성될 Y위치입니다. |
+| layer | [Tile,UI] |
+| border | [LeftTop, RightTop, LeftBottom, RightBottom, Center, Mouse, Map] |
+| image| 표시할 이미지 입니다. |
+| isvisibility | 컨트롤이 보일지 결정합니다. |
+| isenable | 컨트롤을 활성화 할지 선택합니다. |
+
+## sca_add_image
+이미지를 화면에 넣습니다.
+```lua
+function sca_add_image(
+    image inGameImage
+)
+```
+<code>inGameImage</code>   
+넣을 이미지입니다. sca_create_image로 생성된 이미지를 넣으면 됩니다.
+
+## sca_get_image
+화면에서 텍를 찾아서 반환합니다.
+```lua
+function sca_get_image(
+    string label
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
+## sca_remove_image
+화면에서 이미지를 제거합니다.
+```lua
+function sca_remove_image(
+    string label
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
+# TextLabel
+## sca_create_textlabel
+이미지를 생성합니다.
+```lua
+function sca_create_textlabel(
+    string label,
+    table options
+    {
+        float x=10
+        float y=10
+        string layer="UI"
+        string border="LeftTop"
+        string text="Text"
+        float size=12
+        string forecolor="textcolor"
+        string backcolor="textback"
+        string font="consolas"
+        bool isvisibility=true
+        bool isenable=true
+    }
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
+<code>options</code>   
+컨트롤의 속성입니다.
+| 키 | 값 |
+|---|---|
+| x | 생성될 x위치입니다. |
+| y | 생성될 Y위치입니다. |
+| layer | [Tile,UI] |
+| border | [LeftTop, RightTop, LeftBottom, RightBottom, Center, Mouse, Map] |
+| text | 표시할 텍스트 입니다. |
+| size | 글자의 크기입니다. |
+| forecolor | 글자색 입니다. |
+| backcolor | 글자의 배경색 입니다. |
+| font| 폰트입니다. |
+| isvisibility | 컨트롤이 보일지 결정합니다. |
+| isenable | 컨트롤을 활성화 할지 선택합니다. |
+
+## sca_add_textlabel
+텍스트를 화면에 넣습니다.
+```lua
+function sca_add_textlabel(
+    text inGameText
+)
+```
+<code>inGameText</code>   
+넣을 텍스트 입니다. sca_create_textlabel로 생성된 텍스트를 넣으면 됩니다.
+
+## sca_get_textlabel
+화면에서 텍스트를 찾아서 반환합니다.
+```lua
+function sca_get_textlabel(
+    string label
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
+## sca_remove_textlabel
+화면에서 텍스트를 제거합니다.
+```lua
+function sca_remove_textlabel(
+    string label
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
