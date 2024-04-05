@@ -58,7 +58,7 @@ sca_add_brush
 
 # Button
 ## sca_create_button
-설명
+버튼을 생성합니다.
 ```lua
 function sca_create_button(
     string label,
@@ -115,9 +115,40 @@ function sca_create_button(
 | isvisibility | 컨트롤이 보일지 결정합니다. |
 | isenable | 컨트롤을 활성화 할지 선택합니다. |
 
+## sca_add_button
+버튼을 화면에 넣습니다.
+```lua
+function sca_add_button(
+    button inGameButton
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
+## sca_get_button
+화면에서 버튼을 찾아서 반환합니다.
+```lua
+function sca_get_button(
+    string label
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
+## sca_remove_button
+화면에서 버튼을 제거합니다.
+```lua
+function sca_remove_button(
+    string label
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
 # Window
 ## sca_create_window
-설명
+창을 생성하여 반환합니다. 여려가지 컨트롤러들을 담을 수 있고,
+드래그로 이동 할 수 있습니다.
 ```lua
 function sca_create_window(
     string label,
@@ -130,7 +161,7 @@ function sca_create_window(
         string layer="UI"
         string border="LeftTop"
         string borderbrush="windowborder"
-        string fillbrush="buttonbackground"
+        string fillbrush="windowbackground"
         bool isfix=false
         bool isvisibility=true
         bool isenable=true
