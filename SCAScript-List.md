@@ -188,3 +188,33 @@ function sca_create_window(
 | isfix | 드래그로 이동 할 수 있을지 결정합니다. |
 | isvisibility | 컨트롤이 보일지 결정합니다. |
 | isenable | 컨트롤을 활성화 할지 선택합니다. |
+
+## sca_add_window
+창을 화면에 넣습니다.
+```lua
+function sca_add_window(
+    window inGameWindow
+)
+```
+<code>inGameWindow</code>   
+넣을 입니다. sca_create_window로 생성된 버튼을 넣으면 됩니다.
+
+## sca_add_window
+화면에서 창을 찾아서 반환합니다.
+```lua
+function sca_add_window(
+    string label
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
+## sca_remove_window
+화면에서 창을 제거합니다.
+```lua
+function sca_remove_window(
+    string label
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
