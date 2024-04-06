@@ -84,6 +84,7 @@ function sca_create_button(
         bool isvisibility=true
         bool isenable=true
         string text=""
+        string tooltip=""
     }
 )
 ```
@@ -95,6 +96,7 @@ function sca_create_button(
 | 키 | 값 |
 |---|---|
 | text | 버튼에 적혀있는 텍스트입니다. |
+| tooltip | 버튼에 마우스에 가져 갔을 때 나오는 텍스트입니다. |
 | textbrush | 텍스트의 브러시입니다. |
 | x | 생성될 x위치입니다. |
 | y | 생성될 Y위치입니다. |
