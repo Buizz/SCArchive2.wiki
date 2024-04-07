@@ -301,7 +301,7 @@ function sca_create_textlabel(
         string layer="UI"
         string border="LeftTop"
         string text="Text"
-        float maxwidth="Text"
+        float maxwidth=2042
         bool wrap=false
         float size=12
         string forecolor="textcolor"
