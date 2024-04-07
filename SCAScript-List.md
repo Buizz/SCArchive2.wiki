@@ -301,6 +301,8 @@ function sca_create_textlabel(
         string layer="UI"
         string border="LeftTop"
         string text="Text"
+        float maxwidth="Text"
+        bool wrap=false
         float size=12
         string forecolor="textcolor"
         string backcolor="textback"
@@ -323,6 +325,8 @@ function sca_create_textlabel(
 | border | [LeftTop, RightTop, LeftBottom, RightBottom, Center, Mouse, Map] |
 | text | 표시할 텍스트 입니다. |
 | size | 글자의 크기입니다. |
+| maxwidth | 박스의 최대 길이입니다. |
+| wrap | 텍스트 줄 넘김 여부입니다. |
 | forecolor | 글자색 입니다. |
 | backcolor | 글자의 배경색 입니다. |
 | font| 폰트입니다. |
