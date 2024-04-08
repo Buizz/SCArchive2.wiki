@@ -1,130 +1,175 @@
 # 기본
-## sca_Is_sound_playing
-SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+## sca_is_sound_playing
+key를 가진 사운드가 재생 중인지 확인합니다.
 ```lua
-function sca_Is_sound_playing(
-    string logtext
+function sca_is_sound_playing(
+    string key
 )
 ```
-<code>logtext</code>   
-입력할 텍스트입니다.
+<code>key</code>
+사운드의 key입니다.
 
-## sca_Is_sound_exist
-SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+## sca_is_sound_exist
+key를 가진 사운드가 존재 중인지 확인합니다.
 ```lua
-function sca_Is_sound_exist(
-    string logtext
+function sca_is_sound_exist(
+    string key
 )
 ```
-<code>logtext</code>   
-입력할 텍스트입니다.
+<code>key</code>
+사운드의 key입니다.
 
 ## sca_set_script_volume
-SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+스크립트에서 출력하는 음량을 조절합니다.
 ```lua
 function sca_set_script_volume(
-    string logtext
+    float volume
 )
 ```
-<code>logtext</code>   
-입력할 텍스트입니다.
+<code>volume</code>   
+사운드 수치입니다. 0~1이 범위 입니다.
 
 ## sca_set_sound_volume
-SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+특정 사운드에서 출력하는 음량을 조절합니다.
 ```lua
 function sca_set_sound_volume(
-    string logtext
+    string key,
+    float volume
 )
 ```
-<code>logtext</code>   
-입력할 텍스트입니다.
+<code>key</code>
+사운드의 key입니다.
+
+<code>volume</code>   
+사운드 수치입니다. 0~1이 범위 입니다.
 
 ## sca_sound_stop
-SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+key를 가진 사운드를 중지합니다. 재생 시점이 초기화됩니다.
 ```lua
 function sca_sound_stop(
-    string logtext
+    string key
 )
 ```
-<code>logtext</code>   
-입력할 텍스트입니다.
+<code>key</code>
+사운드의 key입니다.
 
 ## sca_sound_resume
-SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+key를 가진 사운드를 다시 재생합니다.
 ```lua
 function sca_sound_resume(
-    string logtext
+    string key
 )
 ```
-<code>logtext</code>   
-입력할 텍스트입니다.
+<code>key</code>
+사운드의 key입니다.
 
 ## sca_sound_pause
-SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+key를 가진 사운드를 멈춥니다. 
 ```lua
 function sca_sound_pause(
     string logtext
 )
 ```
-<code>logtext</code>   
-입력할 텍스트입니다.
+<code>key</code>
+사운드의 key입니다.
 
 ## sca_sound_fadein
-SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+key를 가진 서서히 킵니다.
 ```lua
 function sca_sound_fadein(
-    string logtext
+    string key,
+    int frame
 )
 ```
-<code>logtext</code>   
-입력할 텍스트입니다.
+<code>key</code>
+사운드의 key입니다.
+
+<code>frame</code>
+재생까지 걸리는 프레임입니다.
 
 ## sca_sound_fadeout
-SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+key를 가진 서서히 끕니다.
 ```lua
 function sca_sound_fadeout(
-    string logtext
+    string key,
+    int frame
 )
 ```
-<code>logtext</code>   
-입력할 텍스트입니다.
+<code>key</code>
+사운드의 key입니다.
+
+<code>frame</code>
+멈출 때까지 걸리는 프레임입니다.
 
 ## sca_soundplay
-SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+soundfile을 key로 재생합니다.
 ```lua
 function sca_soundplay(
-    string logtext
+    string soundfile,
+    string key,
+    string type,
+    float volume
 )
 ```
-<code>logtext</code>   
-입력할 텍스트입니다.
+<code>soundfile</code>   
+사운드 파일 이름입니다.
+
+<code>key</code>
+사운드의 key입니다.
+
+<code>type</code>   
+['se','me','bgs','bgm']
+
+<code>volume</code>   
+시작 음량 크기입니다.
 
 ## sca_soundplay_range
-SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+soundfile을 key로 재생합니다.
 ```lua
 function sca_soundplay_range(
-    string logtext
+    string soundfile,
+    string key,
+    string type,
+    float volume,
+    LuaTable range
 )
 ```
-<code>logtext</code>   
-입력할 텍스트입니다.
+<code>soundfile</code>   
+사운드 파일 이름입니다.
+
+<code>key</code>
+사운드의 key입니다.
+
+<code>type</code>   
+['se','me','bgs','bgm']
+
+<code>volume</code>   
+시작 음량 크기입니다.
+
+<code>range</code>   
+재생될 범위입니다. 여러개 설정 할 수 있습니다.
 
 ## sca_listenerpos
-SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+사운드를 듣는 위치를 설정합니다.
 ```lua
 function sca_listenerpos(
-    string logtext
+    int x,
+    int y
 )
 ```
-<code>logtext</code>   
-입력할 텍스트입니다.
+<code>x</code>
+X좌표입니다.
+
+<code>y</code>
+Y좌표입니다.
 
 ## sca_get_rangetable
-SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+key를 가진 사운드의 rangetable을 가져옵니다.
 ```lua
 function sca_get_rangetable(
-    string logtext
+    string key
+    return LuaTable
 )
 ```
-<code>logtext</code>   
-입력할 텍스트입니다.
+<code>key</code>
+사운드의 key입니다.
