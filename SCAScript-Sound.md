@@ -133,12 +133,16 @@ function sca_soundplay_range(
     float volume,
     LuaTable range
     {
-        {float x,
-        float y,
-        float range},
-       {float x,
-        float y,
-        float range},
+        {
+            float x,
+            float y,
+            float range
+        },
+       {
+            float x,
+            float y,
+            float range
+        },
         . . .
     }
 )
