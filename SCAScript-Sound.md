@@ -1,30 +1,130 @@
 # 기본
-## sca_log_print
+## sca_Is_sound_playing
 SCA런처의 로그 창에 특정 텍스트를 출력합니다.
 ```lua
-function sca_log_print(
+function sca_Is_sound_playing(
     string logtext
 )
 ```
 <code>logtext</code>   
 입력할 텍스트입니다.
 
-## sys_return_val
-값을 맵으로 반환하는 함수입니다. 맵에서 Lua 함수를 호출 시 자동으로 사용됩니다.
-수동으로 호출하여 값을 여러 개 넘기는 식의 이용이 가능합니다.
-반환 테이블의 인덱스가 10개를 넘길 수 없으며 배열은 사용 가능하나 이중 배열은 사용 불가능합니다.
+## sca_Is_sound_exist
+SCA런처의 로그 창에 특정 텍스트를 출력합니다.
 ```lua
-function sys_return_val(
-    int funcnum,
-    int returnindex,
-    table table
+function sca_Is_sound_exist(
+    string logtext
 )
 ```
-<code>funcnum</code>   
-로그 출력 용 함수 번호입니다.
+<code>logtext</code>   
+입력할 텍스트입니다.
 
-<code>returnindex</code>   
-반환 받을 때 사용하는 index값입니다
+## sca_set_script_volume
+SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+```lua
+function sca_set_script_volume(
+    string logtext
+)
+```
+<code>logtext</code>   
+입력할 텍스트입니다.
 
-<code>table</code>   
-값을 넘길 테이블입니다.
+## sca_set_sound_volume
+SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+```lua
+function sca_set_sound_volume(
+    string logtext
+)
+```
+<code>logtext</code>   
+입력할 텍스트입니다.
+
+## sca_sound_stop
+SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+```lua
+function sca_sound_stop(
+    string logtext
+)
+```
+<code>logtext</code>   
+입력할 텍스트입니다.
+
+## sca_sound_resume
+SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+```lua
+function sca_sound_resume(
+    string logtext
+)
+```
+<code>logtext</code>   
+입력할 텍스트입니다.
+
+## sca_sound_pause
+SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+```lua
+function sca_sound_pause(
+    string logtext
+)
+```
+<code>logtext</code>   
+입력할 텍스트입니다.
+
+## sca_sound_fadein
+SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+```lua
+function sca_sound_fadein(
+    string logtext
+)
+```
+<code>logtext</code>   
+입력할 텍스트입니다.
+
+## sca_sound_fadeout
+SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+```lua
+function sca_sound_fadeout(
+    string logtext
+)
+```
+<code>logtext</code>   
+입력할 텍스트입니다.
+
+## sca_soundplay
+SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+```lua
+function sca_soundplay(
+    string logtext
+)
+```
+<code>logtext</code>   
+입력할 텍스트입니다.
+
+## sca_soundplay_range
+SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+```lua
+function sca_soundplay_range(
+    string logtext
+)
+```
+<code>logtext</code>   
+입력할 텍스트입니다.
+
+## sca_listenerpos
+SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+```lua
+function sca_listenerpos(
+    string logtext
+)
+```
+<code>logtext</code>   
+입력할 텍스트입니다.
+
+## sca_get_rangetable
+SCA런처의 로그 창에 특정 텍스트를 출력합니다.
+```lua
+function sca_get_rangetable(
+    string logtext
+)
+```
+<code>logtext</code>   
+입력할 텍스트입니다.
