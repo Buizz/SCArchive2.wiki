@@ -131,7 +131,7 @@ function sca_soundplay_range(
     string key,
     string type,
     float volume,
-    LuaTable range
+    table range
     {
         {
             float x,
@@ -181,7 +181,7 @@ key를 가진 사운드의 rangetable을 가져옵니다.
 ```lua
 function sca_get_rangetable(
     string key
-    return LuaTable
+    return table
 )
 ```
 <code>key</code>
