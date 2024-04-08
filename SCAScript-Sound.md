@@ -6,7 +6,7 @@ function sca_is_sound_playing(
     string key
 )
 ```
-<code>key</code>
+<code>key</code>   
 사운드의 key입니다.
 
 ## sca_is_sound_exist
@@ -16,7 +16,7 @@ function sca_is_sound_exist(
     string key
 )
 ```
-<code>key</code>
+<code>key</code>   
 사운드의 key입니다.
 
 ## sca_set_script_volume
@@ -37,7 +37,7 @@ function sca_set_sound_volume(
     float volume
 )
 ```
-<code>key</code>
+<code>key</code>   
 사운드의 key입니다.
 
 <code>volume</code>   
@@ -50,7 +50,7 @@ function sca_sound_stop(
     string key
 )
 ```
-<code>key</code>
+<code>key</code>   
 사운드의 key입니다.
 
 ## sca_sound_resume
@@ -60,7 +60,7 @@ function sca_sound_resume(
     string key
 )
 ```
-<code>key</code>
+<code>key</code>   
 사운드의 key입니다.
 
 ## sca_sound_pause
@@ -70,7 +70,7 @@ function sca_sound_pause(
     string logtext
 )
 ```
-<code>key</code>
+<code>key</code>   
 사운드의 key입니다.
 
 ## sca_sound_fadein
@@ -81,10 +81,10 @@ function sca_sound_fadein(
     int frame
 )
 ```
-<code>key</code>
+<code>key</code>   
 사운드의 key입니다.
 
-<code>frame</code>
+<code>frame</code>   
 재생까지 걸리는 프레임입니다.
 
 ## sca_sound_fadeout
@@ -95,10 +95,10 @@ function sca_sound_fadeout(
     int frame
 )
 ```
-<code>key</code>
+<code>key</code>   
 사운드의 key입니다.
 
-<code>frame</code>
+<code>frame</code>   
 멈출 때까지 걸리는 프레임입니다.
 
 ## sca_soundplay
@@ -114,7 +114,7 @@ function sca_soundplay(
 <code>soundfile</code>   
 사운드 파일 이름입니다.
 
-<code>key</code>
+<code>key</code>   
 사운드의 key입니다.
 
 <code>type</code>   
@@ -150,7 +150,7 @@ function sca_soundplay_range(
 <code>soundfile</code>   
 사운드 파일 이름입니다.
 
-<code>key</code>
+<code>key</code>   
 사운드의 key입니다.
 
 <code>type</code>   
@@ -170,10 +170,10 @@ function sca_listenerpos(
     int y
 )
 ```
-<code>x</code>
+<code>x</code>   
 X좌표입니다.
 
-<code>y</code>
+<code>y</code>   
 Y좌표입니다.
 
 ## sca_get_rangetable
@@ -184,5 +184,5 @@ function sca_get_rangetable(
     return table
 )
 ```
-<code>key</code>
+<code>key</code>   
 사운드의 key입니다.
