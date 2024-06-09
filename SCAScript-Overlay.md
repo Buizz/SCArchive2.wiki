@@ -14,7 +14,68 @@ function sca_overlay_stop(
 
 )
 ```
-sca_add_brush
+
+
+
+
+# 공통
+## sca_add_brush
+브러시를 추가합니다.
+```lua
+function sca_add_brush(
+    string key,
+    int a,
+    int r,
+    int g,
+    int b
+)
+```
+<code>key</code>
+브러시 이름입니다.
+
+<code>a</code>
+투명색(0 ~ 255)
+
+<code>r</code>
+빨강(0 ~ 255)
+
+<code>g</code>
+초록(0 ~ 255)
+
+<code>b</code>
+파랑(0 ~ 255)
+
+## sca_add_object
+컨트롤을 화면에 넣습니다.
+```lua
+function sca_add_object(
+    object control
+)
+```
+<code>control</code>   
+넣을 버튼입니다. sca_create_button로 생성된 버튼을 넣으면 됩니다.
+
+## sca_get_object
+화면에서 컨트롤을 찾아서 반환합니다.
+```lua
+function sca_get_object(
+    string label
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
+## sca_remove_object
+화면에서 컨트롤을 제거합니다.
+```lua
+function sca_remove_object(
+    string label
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
+
 
 # Button
 ## sca_create_button
@@ -77,36 +138,6 @@ function sca_create_button(
 | isvisibility | 컨트롤이 보일지 결정합니다. |
 | isenable | 컨트롤을 활성화 할지 선택합니다. |
 
-## sca_add_button
-버튼을 화면에 넣습니다.
-```lua
-function sca_add_button(
-    button inGameButton
-)
-```
-<code>inGameButton</code>   
-넣을 버튼입니다. sca_create_button로 생성된 버튼을 넣으면 됩니다.
-
-## sca_get_button
-화면에서 버튼을 찾아서 반환합니다.
-```lua
-function sca_get_button(
-    string label
-)
-```
-<code>label</code>   
-컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
-
-## sca_remove_button
-화면에서 버튼을 제거합니다.
-```lua
-function sca_remove_button(
-    string label
-)
-```
-<code>label</code>   
-컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
-
 # Window
 | 키 | 값 |
 |---|---|
@@ -155,36 +186,6 @@ function sca_create_window(
 | isvisibility | 컨트롤이 보일지 결정합니다. |
 | isenable | 컨트롤을 활성화 할지 선택합니다. |
 
-## sca_add_window
-창을 화면에 넣습니다.
-```lua
-function sca_add_window(
-    window inGameWindow
-)
-```
-<code>inGameWindow</code>   
-넣을 입니다. sca_create_window로 생성된 창을 넣으면 됩니다.
-
-## sca_get_window
-화면에서 창을 찾아서 반환합니다.
-```lua
-function sca_get_window(
-    string label
-)
-```
-<code>label</code>   
-컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
-
-## sca_remove_window
-화면에서 창을 제거합니다.
-```lua
-function sca_remove_window(
-    string label
-)
-```
-<code>label</code>   
-컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
-
 # Image
 ## sca_create_image
 이미지를 생성합니다.
@@ -217,36 +218,6 @@ function sca_create_image(
 | image| 표시할 이미지 입니다. |
 | isvisibility | 컨트롤이 보일지 결정합니다. |
 | isenable | 컨트롤을 활성화 할지 선택합니다. |
-
-## sca_add_image
-이미지를 화면에 넣습니다.
-```lua
-function sca_add_image(
-    image inGameImage
-)
-```
-<code>inGameImage</code>   
-넣을 이미지입니다. sca_create_image로 생성된 이미지를 넣으면 됩니다.
-
-## sca_get_image
-화면에서 텍를 찾아서 반환합니다.
-```lua
-function sca_get_image(
-    string label
-)
-```
-<code>label</code>   
-컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
-
-## sca_remove_image
-화면에서 이미지를 제거합니다.
-```lua
-function sca_remove_image(
-    string label
-)
-```
-<code>label</code>   
-컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
 
 # TextLabel
 ## sca_create_textlabel
@@ -292,34 +263,3 @@ function sca_create_textlabel(
 | font| 폰트입니다. |
 | isvisibility | 컨트롤이 보일지 결정합니다. |
 | isenable | 컨트롤을 활성화 할지 선택합니다. |
-
-## sca_add_textlabel
-텍스트를 화면에 넣습니다.
-```lua
-function sca_add_textlabel(
-    text inGameText
-)
-```
-<code>inGameText</code>   
-넣을 텍스트 입니다. sca_create_textlabel로 생성된 텍스트를 넣으면 됩니다.
-
-## sca_get_textlabel
-화면에서 텍스트를 찾아서 반환합니다.
-```lua
-function sca_get_textlabel(
-    string label
-)
-```
-<code>label</code>   
-컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
-
-## sca_remove_textlabel
-화면에서 텍스트를 제거합니다.
-```lua
-function sca_remove_textlabel(
-    string label
-)
-```
-<code>label</code>   
-컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
-
