@@ -49,19 +49,27 @@ function sca_add_brush(
 컨트롤을 화면에 넣습니다.
 ```lua
 function sca_add_object(
+    window window,
     object control
 )
 ```
+<code>window</code>   
+컨트롤을 넣을 window입니다. 최상위 화면에 추가할 꺼면 nil을 넣으면 됩니다.
+
 <code>control</code>   
-넣을 버튼입니다. sca_create_button로 생성된 버튼을 넣으면 됩니다.
+넣을 컨트롤입니다. sca_create로 생성된 컨트롤을 넣으면 됩니다.
 
 ## sca_get_object
 화면에서 컨트롤을 찾아서 반환합니다.
 ```lua
 function sca_get_object(
+    window window,
     string label
 )
 ```
+<code>window</code>   
+컨트롤을 찾을 window입니다. 최상위 화면에서 찾을꺼면 nil을 넣으면 됩니다.
+
 <code>label</code>   
 컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
 
@@ -69,9 +77,13 @@ function sca_get_object(
 화면에서 컨트롤을 제거합니다.
 ```lua
 function sca_remove_object(
+    window window,
     string label
 )
 ```
+<code>window</code>   
+컨트롤을 제거할 window입니다. 최상위 화면에 제거할 꺼면 nil을 넣으면 됩니다.
+
 <code>label</code>   
 컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
 
