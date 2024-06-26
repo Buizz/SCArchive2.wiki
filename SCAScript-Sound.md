@@ -67,7 +67,7 @@ function sca_sound_resume(
 key를 가진 사운드를 멈춥니다. 
 ```lua
 function sca_sound_pause(
-    string logtext
+    string key
 )
 ```
 <code>key</code>   
