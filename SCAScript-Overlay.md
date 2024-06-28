@@ -151,12 +151,6 @@ function sca_create_button(
 | isenable | 컨트롤을 활성화 할지 선택합니다. |
 
 # Window
-| 키 | 값 |
-|---|---|
-| textlabels | textlabel이 들어 있는 table입니다. |
-| images | image가 들어 있는 table입니다. |
-| buttons | button가 들어 있는 table입니다. |
-
 ## sca_create_window
 창을 생성하여 반환합니다. 여려가지 컨트롤러들을 담을 수 있고,
 드래그로 이동 할 수 있습니다.
