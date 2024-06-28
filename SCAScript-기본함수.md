@@ -68,7 +68,7 @@ function sca_write_script_variable(
 변수의 이름입니다.
 
 <code>value</code>   
-적을 값입니다.
+저장할 값입니다.
 
 ## sca_read_script_variable
 유즈맵에 저장된 변수를 값을 읽습니다.
