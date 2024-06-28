@@ -86,7 +86,7 @@ function sca_get_scoreboard(
     return table
 )
 ```
-<code>loadtags</code>
+<code>loadtags</code>   
 읽어 올 tag를 설정합니다.   
 datakey[i] = key의 형태입니다.
 
