@@ -47,3 +47,27 @@ function sca_on_start_script(
 
 )
 ```
+
+## sca_write_script_variable
+유즈맵에서 저장된 변수를 씁니다.
+```lua
+function sca_write_script_variable(
+    string key,
+    uint value
+)
+```
+<code>key</code>   
+변수의 이름입니다.
+
+<code>value</code>   
+적을 값입니다.
+
+## sca_read_script_variable
+유즈맵에 저장된 변수를 값을 읽습니다.
+```lua
+function sca_read_script_variable(
+    string key
+)
+```
+<code>key</code>   
+변수의 이름입니다.
