@@ -12,7 +12,7 @@ function sca_log_print(
 ## sca_log_error_print
 SCA런처의 로그 창에 에러 텍스트를 출력합니다.
 ```lua
-function sca_log_print(
+function sca_log_error_print(
     string logtext
 )
 ```
