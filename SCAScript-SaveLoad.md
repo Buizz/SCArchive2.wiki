@@ -110,7 +110,7 @@ function sca_search_user(
     int max
 )
 ```
-<code>loadtags</code>
+<code>loadtags</code>   
 읽어 올 tag를 설정합니다.   
 loadtags[i] = key의 형태입니다.
 
