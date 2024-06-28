@@ -9,6 +9,16 @@ function sca_log_print(
 <code>logtext</code>   
 입력할 텍스트입니다.
 
+## sca_log_error_print
+SCA런처의 로그 창에 에러 텍스트를 출력합니다.
+```lua
+function sca_log_print(
+    string logtext
+)
+```
+<code>logtext</code>   
+입력할 텍스트입니다.
+
 ## sys_return_val
 값을 맵으로 반환하는 함수입니다. 맵에서 Lua 함수를 호출 시 자동으로 사용됩니다.
 수동으로 호출하여 값을 여러 개 넘기는 식의 이용이 가능합니다.
