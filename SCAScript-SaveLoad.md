@@ -19,15 +19,15 @@ SCA서버에서 데이터를 읽어옵니다.
 ```lua
 function sca_load(
     int slot,
-    table datakey,
+    table loadtags,
     return table
 )
 ```
 <code>slot</code>   
 읽어올 슬롯입니다.
 
-<code>data</code>   
-datakey[i] = key의 형태로 저장할 값을 넘겨줍니다.
+<code>loadtags</code>   
+loadtags[i] = key의 형태로 저장할 값을 넘겨줍니다.
 서버에 등록되지 않은 key는 읽어 올 수 없습니다.
 
 <code>return</code>   
@@ -58,7 +58,7 @@ SCA서버에서 특정 유저의 데이터를 읽어옵니다.
 function sca_load_from_scaid(
     uint scaid,
     int slot,
-    table datakey,
+    table loadtags,
     return table
 )
 ```
@@ -68,7 +68,7 @@ function sca_load_from_scaid(
 <code>slot</code>   
 읽어올 슬롯입니다.
 
-<code>data</code>   
+<code>loadtags</code>   
 datakey[i] = key의 형태로 저장할 값을 넘겨줍니다.
 서버에 등록되지 않은 key는 읽어 올 수 없습니다.
 
@@ -80,13 +80,13 @@ return[key] = data 형태로 반환합니다.
 SCA 순위표를 가져옵니다.
 ```lua
 function sca_get_scoreboard(
-    table tag,
+    table loadtags,
     int start,
     int end,
     return table
 )
 ```
-<code>tag</code>
+<code>loadtags</code>
 읽어 올 tag를 설정합니다.   
 datakey[i] = key의 형태입니다.
 
@@ -104,15 +104,15 @@ return[key] = data 형태로 반환합니다.
 SCA 순위표를 가져옵니다.
 ```lua
 function sca_search_user(
-    table tag,
+    table loadtags,
     string searchtag,
     int min,
     int max
 )
 ```
-<code>tag</code>
+<code>loadtags</code>
 읽어 올 tag를 설정합니다.   
-datakey[i] = key의 형태입니다.
+loadtags[i] = key의 형태입니다.
 
 <code>searchtag</code>   
 검색할 기준의 값입니다.
