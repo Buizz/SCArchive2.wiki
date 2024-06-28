@@ -1,4 +1,4 @@
-# Save
+# Save&Load
 ## sca_save
 SCA서버에 데이터를 저장합니다.
 ```lua
