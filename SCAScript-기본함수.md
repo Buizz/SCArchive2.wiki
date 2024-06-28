@@ -48,6 +48,14 @@ function sca_on_start_script(
 )
 ```
 
+## sca_get_room_SCAID
+현재 플레이중인 플레이어들의 SCAID 리스트를 불러옵니다.
+```lua
+function sca_get_room_SCAID(
+    return luatable
+)
+```
+
 ## sca_write_script_variable
 유즈맵에서 저장된 변수를 씁니다.
 ```lua
