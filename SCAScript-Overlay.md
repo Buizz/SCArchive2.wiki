@@ -205,6 +205,9 @@ function sca_create_image(
         string layer="UI"
         string border="LeftTop"
         string image="blank"
+        float width=100
+        float height=20
+        bool isfix=false
         bool isvisibility=true
         bool isenable=true
     }
