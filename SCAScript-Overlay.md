@@ -113,6 +113,8 @@ function sca_create_button(
         string hoverimage="blank"
         string clickimage="blank"
         string disableimage="blank"
+        float radius=10
+        float stroke=3
         bool isusebrush=true
         bool isvisibility=true
         bool isenable=true
@@ -167,6 +169,8 @@ function sca_create_window(
         string border="LeftTop"
         string borderbrush="windowborder"
         string fillbrush="windowbackground"
+        float radius=2
+        float stroke=3
         bool isfix=false
         bool isvisibility=true
         bool isenable=true
@@ -246,6 +250,59 @@ function sca_create_textlabel(
         float size=12
         string forecolor="textcolor"
         string backcolor="textback"
+        string font="consolas"
+        bool isvisibility=true
+        bool isenable=true
+    }
+)
+```
+<code>label</code>   
+컨트롤을 식별할 이름입니다. 여러 코드에 사용됩니다.
+
+<code>options</code>   
+컨트롤의 속성입니다.
+| 키 | 값 |
+|---|---|
+| x | 생성될 x위치입니다. |
+| y | 생성될 Y위치입니다. |
+| layer | [Tile,UI] |
+| border | [LeftTop, RightTop, LeftBottom, RightBottom, Center, Mouse, Map] |
+| text | 표시할 텍스트 입니다. |
+| size | 글자의 크기입니다. |
+| maxwidth | 박스의 최대 길이입니다. |
+| wrap | 텍스트 줄 넘김 여부입니다. |
+| forecolor | 글자색 입니다. |
+| backcolor | 글자의 배경색 입니다. |
+| font| 폰트입니다. |
+| isvisibility | 컨트롤이 보일지 결정합니다. |
+| isenable | 컨트롤을 활성화 할지 선택합니다. |
+
+# TextLabel
+## sca_create_textbox
+이미지를 생성합니다.
+```lua
+function sca_create_textbox(
+    string label,
+    table options
+    {
+        float x=10
+        float y=10
+        float width=100
+        float height=20
+        string layer="UI"
+        string border="LeftTop"
+        string text="Text"
+        float maxwidth=2042
+        bool wrap=false
+        string borderbrush="textboxborder"
+        string defaultbrush="textboxbackground"
+        string hoverbrush="buttonhover"
+        string clickbrush="buttonclick"
+        string disablebrush="buttondisable"
+        string textbrush="textboxtextcolor"
+        float padding=4
+        float radius=2
+        float stroke=3
         string font="consolas"
         bool isvisibility=true
         bool isenable=true
