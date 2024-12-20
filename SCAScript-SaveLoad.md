@@ -122,3 +122,11 @@ loadtags[i] = key의 형태입니다.
 
 <code>max</code>   
 최대 값입니다.
+
+## sca_ban
+플레이 중인 현재 유저를 Ban합니다.
+```lua
+function sca_ban(
+
+)
+```
