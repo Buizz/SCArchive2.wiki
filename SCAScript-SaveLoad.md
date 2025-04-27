@@ -13,9 +13,11 @@ function sca_save(
 <code>data</code>   
 data[key] = data:index의 형태로 저장할 값을 넘겨줍니다.
 서버에 등록되지 않은 key로도 저장됩니다.
-<code>local data= {}
+```lua
+local data= {}
 data["SaveTag"] = "1234:0"
-sca_save(0, data)</code>
+sca_save(0, data)
+```
 
 ## sca_load
 SCA서버에서 데이터를 읽어옵니다.
@@ -32,14 +34,14 @@ function sca_load(
 <code>loadtags</code>   
 loadtags[i] = key의 형태로 저장할 값을 넘겨줍니다.
 서버에 등록되지 않은 key는 읽어 올 수 없습니다.
-<code>
+```lua
 local data= {}
 data[0] = "SaveTag"
 local loadtable = sca_load(0, data)
 if loadtable["success"] == "true" then
 	valuetextbox.text = loadtable["SaveTag"]
 end
-</code>
+```
 
 <code>return</code>   
 return[key] = data 형태로 반환합니다.
