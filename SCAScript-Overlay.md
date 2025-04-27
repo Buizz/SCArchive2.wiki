@@ -15,7 +15,28 @@ function sca_overlay_stop(
 )
 ```
 
+# 이벤트
 
+## on_click(key)
+
+해당 컨트롤을 클릭할 시 호출합니다. 만약 on_click = "mouse_click"로 컨트롤을 만든다면
+mouse_click(key)로 함수를 호출합니다. key에는 컨트롤의 이름이 들어갑니다.
+
+## on_mouse_move(key, mouse_x, mouse_y)
+
+해당 컨트롤 위에서 마우스를 이동 할 시 호출합니다. 만약 on_mouse_move = "mouse_move"로 컨트롤을 만든다면
+mouse_move(key, mouse_x, mouse_y)로 함수를 호출합니다. key에는 컨트롤의 이름이 들어갑니다.
+mouse_x, mouse_y에는 마우스의 좌표가 들어갑니다.
+
+## on_mouse_down(key)
+
+## on_mouse_up(key)
+
+## on_drag_start(key, mouse_x, mouse_y)
+
+## on_drag_move(key, mouse_x, mouse_y)
+
+## on_drag_end(key, mouse_x, mouse_y)
 
 
 # 공통
@@ -120,13 +141,6 @@ function sca_create_button(
         bool isenable=true
         string text=""
         string tooltip=""
-        string on_click=""
-        string on_mouse_move=""
-        string on_mouse_down=""
-        string on_mouse_up=""
-        string on_drag_start=""
-        string on_drag_move=""
-        string on_drag_end=""
     }
 )
 ```
@@ -181,13 +195,6 @@ function sca_create_window(
         bool isfix=false
         bool isvisibility=true
         bool isenable=true
-        string on_click=""
-        string on_mouse_move=""
-        string on_mouse_down=""
-        string on_mouse_up=""
-        string on_drag_start=""
-        string on_drag_move=""
-        string on_drag_end=""
     }
 )
 ```
@@ -228,13 +235,6 @@ function sca_create_image(
         bool isfix=false
         bool isvisibility=true
         bool isenable=true
-        string on_click=""
-        string on_mouse_move=""
-        string on_mouse_down=""
-        string on_mouse_up=""
-        string on_drag_start=""
-        string on_drag_move=""
-        string on_drag_end=""
     }
 )
 ```
@@ -274,13 +274,6 @@ function sca_create_textlabel(
         string font="consolas"
         bool isvisibility=true
         bool isenable=true
-        string on_click=""
-        string on_mouse_move=""
-        string on_mouse_down=""
-        string on_mouse_up=""
-        string on_drag_start=""
-        string on_drag_move=""
-        string on_drag_end=""
     }
 )
 ```
@@ -334,13 +327,6 @@ function sca_create_textbox(
         string font="consolas"
         bool isvisibility=true
         bool isenable=true
-        string on_click=""
-        string on_mouse_move=""
-        string on_mouse_down=""
-        string on_mouse_up=""
-        string on_drag_start=""
-        string on_drag_move=""
-        string on_drag_end=""
     }
 )
 ```
