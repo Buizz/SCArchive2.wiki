@@ -120,6 +120,13 @@ function sca_create_button(
         bool isenable=true
         string text=""
         string tooltip=""
+        string on_click=""
+        string on_mouse_move=""
+        string on_mouse_down=""
+        string on_mouse_up=""
+        string on_drag_start=""
+        string on_drag_move=""
+        string on_drag_end=""
     }
 )
 ```
@@ -174,6 +181,13 @@ function sca_create_window(
         bool isfix=false
         bool isvisibility=true
         bool isenable=true
+        string on_click=""
+        string on_mouse_move=""
+        string on_mouse_down=""
+        string on_mouse_up=""
+        string on_drag_start=""
+        string on_drag_move=""
+        string on_drag_end=""
     }
 )
 ```
@@ -214,6 +228,13 @@ function sca_create_image(
         bool isfix=false
         bool isvisibility=true
         bool isenable=true
+        string on_click=""
+        string on_mouse_move=""
+        string on_mouse_down=""
+        string on_mouse_up=""
+        string on_drag_start=""
+        string on_drag_move=""
+        string on_drag_end=""
     }
 )
 ```
@@ -253,6 +274,13 @@ function sca_create_textlabel(
         string font="consolas"
         bool isvisibility=true
         bool isenable=true
+        string on_click=""
+        string on_mouse_move=""
+        string on_mouse_down=""
+        string on_mouse_up=""
+        string on_drag_start=""
+        string on_drag_move=""
+        string on_drag_end=""
     }
 )
 ```
@@ -306,6 +334,13 @@ function sca_create_textbox(
         string font="consolas"
         bool isvisibility=true
         bool isenable=true
+        string on_click=""
+        string on_mouse_move=""
+        string on_mouse_down=""
+        string on_mouse_up=""
+        string on_drag_start=""
+        string on_drag_move=""
+        string on_drag_end=""
     }
 )
 ```
