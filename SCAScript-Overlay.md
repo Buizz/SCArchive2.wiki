@@ -18,26 +18,16 @@ function sca_overlay_stop(
 # 이벤트
 
 ## on_click(key)
-
-해당 컨트롤을 클릭할 시 호출합니다. 만약 on_click = "mouse_click"로 컨트롤을 만든다면
-mouse_click(key)로 함수를 호출합니다. key에는 컨트롤의 이름이 들어갑니다.
-
 ## on_mouse_move(key, mouse_x, mouse_y)
-
-해당 컨트롤 위에서 마우스를 이동 할 시 호출합니다. 만약 on_mouse_move = "mouse_move"로 컨트롤을 만든다면
-mouse_move(key, mouse_x, mouse_y)로 함수를 호출합니다. key에는 컨트롤의 이름이 들어갑니다.
-mouse_x, mouse_y에는 마우스의 좌표가 들어갑니다.
-
 ## on_mouse_down(key)
-
 ## on_mouse_up(key)
-
 ## on_drag_start(key, mouse_x, mouse_y)
-
 ## on_drag_move(key, mouse_x, mouse_y)
-
 ## on_drag_end(key, mouse_x, mouse_y)
 
+해당 컨트롤을 클릭할 시 호출합니다. 만약 on_click = "mouse_click"로 컨트롤을 만든다면
+mouse_click(luatable table)로 함수를 호출합니다. 
+table안에 각각 key, mouse_x등이 인자로 들어갑니다.
 
 # 공통
 ## sca_add_brush
