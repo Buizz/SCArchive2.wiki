@@ -126,9 +126,9 @@ function sca_create_button(
         string disableimage="blank"
         float radius=10
         float stroke=3
-        bool isusebrush=true
-        bool isvisibility=true
-        bool isenable=true
+        bool is_usebrush=true
+        bool is_visibility=true
+        bool is_enable=true
         string text=""
         string tooltip=""
     }
@@ -159,9 +159,9 @@ function sca_create_button(
 | hoverimage | 마우스가 있을 때의 이미지입니다. |
 | clickimage | 클릭 했을 때의 이미지입니다. |
 | disableimage | 비활성화 되었을 때의 이미지입니다. |
-| isusebrush | 이미지를 사용해 그릴지 브러시를 사용해 그릴지 설정합니다. |
-| isvisibility | 컨트롤이 보일지 결정합니다. |
-| isenable | 컨트롤을 활성화 할지 선택합니다. |
+| is_usebrush | 이미지를 사용해 그릴지 브러시를 사용해 그릴지 설정합니다. |
+| is_visibility | 컨트롤이 보일지 결정합니다. |
+| is_enable | 컨트롤을 활성화 할지 선택합니다. |
 
 # Window
 ## sca_create_window
@@ -182,9 +182,9 @@ function sca_create_window(
         string fillbrush="windowbackground"
         float radius=2
         float stroke=3
-        bool isfix=false
-        bool isvisibility=true
-        bool isenable=true
+        bool is_fix=false
+        bool is_visibility=true
+        bool is_enable=true
     }
 )
 ```
@@ -203,9 +203,9 @@ function sca_create_window(
 | border | [LeftTop, RightTop, LeftBottom, RightBottom, Center, Mouse, Map] |
 | borderbrush | 외곽선 브러시입니다. |
 | fillbrush | 배경 브러시입니다. |
-| isfix | 드래그로 이동 할 수 있을지 결정합니다. |
-| isvisibility | 컨트롤이 보일지 결정합니다. |
-| isenable | 컨트롤을 활성화 할지 선택합니다. |
+| is_fix | 드래그로 이동 할 수 있을지 결정합니다. |
+| is_visibility | 컨트롤이 보일지 결정합니다. |
+| is_enable | 컨트롤을 활성화 할지 선택합니다. |
 
 # Image
 ## sca_create_image
@@ -222,9 +222,9 @@ function sca_create_image(
         string image="blank"
         float width=100
         float height=20
-        bool isfix=false
-        bool isvisibility=true
-        bool isenable=true
+        bool is_fix=false
+        bool is_visibility=true
+        bool is_enable=true
     }
 )
 ```
@@ -240,8 +240,8 @@ function sca_create_image(
 | layer | [Tile,UI] |
 | border | [LeftTop, RightTop, LeftBottom, RightBottom, Center, Mouse, Map] |
 | image| 표시할 이미지 입니다. |
-| isvisibility | 컨트롤이 보일지 결정합니다. |
-| isenable | 컨트롤을 활성화 할지 선택합니다. |
+| is_visibility | 컨트롤이 보일지 결정합니다. |
+| is_enable | 컨트롤을 활성화 할지 선택합니다. |
 
 # TextLabel
 ## sca_create_textlabel
@@ -262,8 +262,8 @@ function sca_create_textlabel(
         string forecolor="textcolor"
         string backcolor="textback"
         string font="consolas"
-        bool isvisibility=true
-        bool isenable=true
+        bool is_visibility=true
+        bool is_enable=true
     }
 )
 ```
@@ -285,8 +285,8 @@ function sca_create_textlabel(
 | forecolor | 글자색 입니다. |
 | backcolor | 글자의 배경색 입니다. |
 | font| 폰트입니다. |
-| isvisibility | 컨트롤이 보일지 결정합니다. |
-| isenable | 컨트롤을 활성화 할지 선택합니다. |
+| is_visibility | 컨트롤이 보일지 결정합니다. |
+| is_enable | 컨트롤을 활성화 할지 선택합니다. |
 
 # TextLabel
 ## sca_create_textbox
@@ -315,8 +315,8 @@ function sca_create_textbox(
         float radius=2
         float stroke=3
         string font="consolas"
-        bool isvisibility=true
-        bool isenable=true
+        bool is_visibility=true
+        bool is_enable=true
     }
 )
 ```
@@ -338,5 +338,5 @@ function sca_create_textbox(
 | forecolor | 글자색 입니다. |
 | backcolor | 글자의 배경색 입니다. |
 | font| 폰트입니다. |
-| isvisibility | 컨트롤이 보일지 결정합니다. |
-| isenable | 컨트롤을 활성화 할지 선택합니다. |
+| is_visibility | 컨트롤이 보일지 결정합니다. |
+| is_enable | 컨트롤을 활성화 할지 선택합니다. |
